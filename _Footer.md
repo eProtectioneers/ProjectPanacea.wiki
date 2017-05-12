@@ -1,1 +1,1 @@
-@eProtectioneers (r) 2016/17. ProjectPanacea has been created with an educational purpose!
+@eProtectioneers (r) 2016/17. ProjectPanacea has been created with data privacy in mind! Support us!
