@@ -1,3 +1,4 @@
+## Project Panacea
 Settings contain basic information about Exchange Account credentials (username and password) and Exchange Account connection settings. In one of the future releases, your will be able to select other providers than Google-Mail. (Your provider needs to support POP3 Access)
 
 ### **1.1 User Login**
